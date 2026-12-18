@@ -1,3 +1,7 @@
+> **Burrow has moved to Tangled:** https://tangled.org/alex.sorlie.io/Burrow
+> Downloads and updates: https://updates.sorlie.io/burrow/Burrow.dmg
+> This GitHub repository is archived and no longer updated.
+
 <p align="center">
   <img src="burrow-icon-dark.png" width="128" height="128" alt="Burrow icon">
 </p>
