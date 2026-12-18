@@ -53,5 +53,34 @@ a { color: -apple-system-blue; text-decoration: none; }
 &lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: https://github.com/SuperManifolds/Burrow/compare/v0.1.0...v0.2.0&lt;/p&gt;</description>
       <enclosure url="https://github.com/SuperManifolds/Burrow/releases/download/v0.2.0/Burrow.dmg" length="8765232" type="application/octet-stream" sparkle:edSignature="NeYUPvnT1ZnIc8Ag2FJYIGYSon1X+U5EOAh49Xxbl30r26eZgobr3HZmYdHD7Y4OYYRomIcCAKGFbAX/mEyNAQ==" />
     </item>
+      <item>
+      <title>Version 0.3.0</title>
+      <pubDate>Fri, 18 Dec 2026 22:38:06 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
+      <description>&lt;style&gt;
+body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; color: -apple-system-label; }
+h2 { font-size: 15px; margin: 16px 0 8px; }
+h3 { font-size: 14px; margin: 12px 0 6px; }
+ul { padding-left: 20px; margin: 4px 0; }
+li { margin: 2px 0; }
+code { background: -apple-system-quaternary-label; padding: 1px 4px; border-radius: 3px; font-size: 12px; }
+a { color: -apple-system-blue; text-decoration: none; }
+&lt;/style&gt;
+&lt;ul&gt;
+&lt;li&gt;chore: bump version to 0.3.0&lt;/li&gt;
+&lt;li&gt;ci: drop GitHub Actions, CI runs on Tangled&lt;/li&gt;
+&lt;li&gt;feat: read updates from updates.sorlie.io&lt;/li&gt;
+&lt;li&gt;ci: release from Tangled tags via Buildkite&lt;/li&gt;
+&lt;li&gt;ci: run CI on Tangled via tack and Buildkite&lt;/li&gt;
+&lt;li&gt;fix(lint): satisfy SwiftLint 0.65 aspect-ratio and superfluous-disable rules&lt;/li&gt;
+&lt;li&gt;fix: update Sparkle to 2.10.1 for installer and delta security fixes&lt;/li&gt;
+&lt;li&gt;feat: add performance mode via GotaTun LaunchDaemon&lt;/li&gt;
+&lt;li&gt;refactor: rename TunnelManager to WireGuardTunnelManager&lt;/li&gt;
+&lt;li&gt;fix: use system semantic colors in Sparkle changelog for dark mode&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.sorlie.io/burrow/Burrow-0.3.0.dmg" length="10125487" type="application/octet-stream" sparkle:edSignature="ZPSIGzsT2sr5GctiQ0IrvY+1WoI92StfLLO2HDrMgexC9HNKvDHaYaj5X4FUrStCoudyfU0IZGgpmn32//TKCQ==" />
+    </item>
   </channel>
 </rss>
